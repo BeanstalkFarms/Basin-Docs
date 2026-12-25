@@ -6,7 +6,7 @@
 * [**Docs**](https://docs.basin.exchange/)
 * [**Discord**](https://basin.exchange/discord)
 * [**GitHub**](https://github.com/BeanstalkFarms#basin-1)
-* [**Bug Bounty Program**](https://immunefi.com/bounty/beanstalk/)
+* [**Beanstalk Bug Bounty on Sherlock**](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69)
 
 ### Documentation
 
@@ -17,9 +17,8 @@
 
 ### Security
 
-* [**Immunefi Bug Bounty Program**](https://immunefi.com/bounty/beanstalk)
 * [**Basin Audits**](https://github.com/BeanstalkFarms/Beanstalk-Audits#ecosystem-audit-reports-on-arweave)
-* [Bug Reports](https://community.bean.money/bug-reports)
+* [Current scope and reporting instructions](https://app.sherlock.xyz/bug-bounties/a80bd46f-8b8a-45f7-a245-563d41566d69)
 
 ### Social
 
