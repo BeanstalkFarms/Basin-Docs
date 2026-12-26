@@ -16,4 +16,4 @@ The following guides have step-by-step walkthroughs for connecting to and intera
 
 ### Deploy a new Well
 
-* [Deploy a new Well step by step guide](deploy-a-well/deploy-well.md)
+* [Deploy a new Well step by step guide](deploying-wells/deploy-a-well.md)
